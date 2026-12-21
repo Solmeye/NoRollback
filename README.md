@@ -8,13 +8,13 @@
 
 </center>
 
-NoRollback is a project that removes 99% _(source : trust me)_ of rollbacks.
+NoRollback is a project that removes most rollbacks.
 
-**You can remove this project from a world after loading a world with it. One use is enough.**
+**You can remove this project from a world (singleplayer or server) after loading it with this project. One use is enough.**
 
-## How it works ?
+## How does it work?
 It sets the game rule `elytra_movement_check` and `player_movement_check` to false.
-This allowed to ignore the player's speed limit & speed limit when using elytra, removing most rollbacks at the cost of making easier to cheat on a server. (source : [Minecraft Wiki - Gamerule](https://minecraft.wiki/w/Game_rule))
+This allow to ignore the player's speed limit & speed limit when using elytra, removing most rollbacks at the cost of making easier to cheat on a server. (source : [Minecraft Wiki](https://minecraft.wiki/w/Game_rule))
 
 ## Complementary
-If you use this project, you might be interested by [Eslium](https://modrinth.com/project/zaVwh7an)
+You might be interested by [Eslium](https://modrinth.com/project/zaVwh7an)
